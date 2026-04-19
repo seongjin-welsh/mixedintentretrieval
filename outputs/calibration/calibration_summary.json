@@ -1,0 +1,11 @@
+{
+  "sample_size_requested": 100,
+  "sample_size_used": 100,
+  "max_window_size": 20,
+  "pass_threshold": 0.9,
+  "aggregation_quantile": 0.9,
+  "num_window_success_songs": 99,
+  "num_chunk_success_songs": 99,
+  "global_window_size": 10,
+  "global_chunk_size": 5
+}

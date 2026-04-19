@@ -1,0 +1,4 @@
+p,online ever-hit rate,online final-hit rate,first-hit but final-fail rate,final/ever retention ratio
+0.5,1.0,0.92625,0.07375,0.92625
+0.6,1.0,0.8825,0.1175,0.8825
+0.7,1.0,0.81375,0.18625,0.81375

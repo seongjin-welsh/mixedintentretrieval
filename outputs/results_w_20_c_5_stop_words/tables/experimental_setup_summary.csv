@@ -1,0 +1,12 @@
+setting,proposal,actual,note
+Corpus,lyrics_1000.jl,lyrics_1000.jl,
+Number of trials per p,not specified in proposal,800,proposal vs actual differ
+p values,"[0.5, 0.6, 0.7]","[0.5, 0.6, 0.7]",
+T,120,120,
+chunk size,2,5,Proposal used chunk size 2; actual run uses configured chunk size.
+window size W,tune / proposal-dependent,20,proposal vs actual differ
+stickiness s,tune / proposal-dependent,0.55,proposal vs actual differ
+retrieve_every,every step or every r steps,3,proposal vs actual differ
+top-k,10,10,
+oracle max n,10,10,
+stopword filtering,planned (pure-stopword bigram filtering),False,proposal vs actual differ

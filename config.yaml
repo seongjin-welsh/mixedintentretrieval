@@ -1,0 +1,35 @@
+data:
+  corpus_path: "lyrics_1000.jl"
+  format: "jsonl"
+  text_field: "lyrics"
+  id_field: "song"
+
+retrieval:
+  backend: "bm25_inmemory"
+  top_k: 10
+  k1: 1.5
+  b: 0.75
+
+streaming:
+  window_size: 20
+  stride: 1
+  pi_init: 0.5
+  update_rate: 0.1
+  use_sliding_window: true
+  chunk_size: 2
+
+evaluation:
+  metrics: ["hit@k", "mrr@k", "time_to_identification"]
+  k: 10
+  num_trials: 300
+  seed: 29
+
+calibration:
+  enabled: False
+  sample_size: 100
+  max_window_size: 20
+  pass_threshold: 0.9
+  aggregation_quantile: 0.9
+  output_dir: "outputs/calibration"
+
+output_dir: "outputs/runs"

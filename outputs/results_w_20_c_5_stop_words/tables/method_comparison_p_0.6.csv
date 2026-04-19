@@ -1,0 +1,5 @@
+p,method,mean_hit,mean_mrr,mean_tti_success_only,n_trials,n_tti_success
+0.6,single_bm25,0.98,0.953312996031746,,800,0
+0.6,online,0.465,0.6691946924603174,5.050062578222779,800,799
+0.6,contiguous,0.9975,0.9652118055555554,4.26375,800,800
+0.6,oracle_bruteforce,0.995,0.9971875,4.0425,800,800

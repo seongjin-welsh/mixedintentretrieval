@@ -1,0 +1,90 @@
+
+Saving report artifacts under: D:\mixed_intent_retrieval\outputs\results_w_20_c_2
+
+Running p=0.5
+p=0.5: 100 trials completed
+p=0.5: 200 trials completed
+p=0.5: 300 trials completed
+p=0.5: 400 trials completed
+p=0.5: 500 trials completed
+p=0.5: 600 trials completed
+p=0.5: 700 trials completed
+p=0.5: 800 trials completed
+
+Running p=0.6
+p=0.6: 100 trials completed
+p=0.6: 200 trials completed
+p=0.6: 300 trials completed
+p=0.6: 400 trials completed
+p=0.6: 500 trials completed
+p=0.6: 600 trials completed
+p=0.6: 700 trials completed
+p=0.6: 800 trials completed
+
+Running p=0.7
+p=0.7: 100 trials completed
+p=0.7: 200 trials completed
+p=0.7: 300 trials completed
+p=0.7: 400 trials completed
+p=0.7: 500 trials completed
+p=0.7: 600 trials completed
+p=0.7: 700 trials completed
+p=0.7: 800 trials completed
+
+=== Report Data A: Representative Trial Case Studies ===
+
+[stable success] n_selected=2
+  case 1 | p=0.5 | tti=3 | final_dual_hit=1.0 | docs=(G-eazy-intro-when-its-dark-out-lyrics vs Freddie-gibbs-and-madlib-supplier-lyrics)
+    single ranks A/B=(1, 1) | online ranks A/B=(2, 1)
+    final query_A: only meaning whether
+    final query_B: go night night night know know do good good good man people ...
+  case 2 | p=0.5 | tti=3 | final_dual_hit=1.0 | docs=(G-eazy-intro-when-its-dark-out-lyrics vs Freddie-gibbs-and-madlib-supplier-lyrics)
+    single ranks A/B=(1, 1) | online ranks A/B=(1, 1)
+    final query_A: had lightning do yeah thing get matter what
+    final query_B: night go gentle gentle know rage sample they're end because words against ...
+
+[first hit but final fail] n_selected=2
+  case 1 | p=0.5 | tti=6 | final_dual_hit=0.0 | docs=(G-eazy-intro-when-its-dark-out-lyrics vs Freddie-gibbs-and-madlib-supplier-lyrics)
+    single ranks A/B=(1, 1) | online ranks A/B=(1, None)
+    final query_A: (empty)
+    final query_B: do do do get get against had had people people go go ...
+  case 2 | p=0.5 | tti=12 | final_dual_hit=0.0 | docs=(G-eazy-intro-when-its-dark-out-lyrics vs Freddie-gibbs-and-madlib-supplier-lyrics)
+    single ranks A/B=(1, 1) | online ranks A/B=(1, None)
+    final query_A: do do do night go go go gentle gentle rage rage good ...
+    final query_B: because words thing get
+
+[never reached dual success] n_selected=0
+  no cases
+
+=== Report Data B: Majority/Minority Rank Statistics ===
+
+p=0.5
+  balanced split | single A hit@10=0.986 rank=1.079 | single B hit@10=0.994 rank=1.089
+  balanced split | online A hit@10=0.960 rank=1.335 | online B hit@10=0.966 rank=1.348
+
+p=0.6
+  single mixed | majority hit@10=1.000 rank=1.025 | minority hit@10=0.954 rank=1.325
+  online dual  | majority hit@10=0.981 rank=1.125 | minority hit@10=0.901 rank=1.598
+
+p=0.7
+  single mixed | majority hit@10=1.000 rank=1.006 | minority hit@10=0.871 rank=1.725
+  online dual  | majority hit@10=0.996 rank=1.051 | minority hit@10=0.818 rank=2.135
+
+=== Report Data C: Token Quality Summary ===
+
+p=0.5
+  stable_success | n=741 | mixed_stop=0.000 | mixed_unique=0.755 | queryA_stop=0.000 | queryB_stop=0.000 | query_overlap=0.393
+  transient_success | n=59 | mixed_stop=0.000 | mixed_unique=0.651 | queryA_stop=0.000 | queryB_stop=0.000 | query_overlap=0.745
+  never_success | n=0 | mixed_stop=NA | mixed_unique=NA | queryA_stop=NA | queryB_stop=NA | query_overlap=NA
+
+p=0.6
+  stable_success | n=706 | mixed_stop=0.000 | mixed_unique=0.723 | queryA_stop=0.000 | queryB_stop=0.000 | query_overlap=0.439
+  transient_success | n=94 | mixed_stop=0.000 | mixed_unique=0.631 | queryA_stop=0.000 | queryB_stop=0.000 | query_overlap=0.669
+  never_success | n=0 | mixed_stop=NA | mixed_unique=NA | queryA_stop=NA | queryB_stop=NA | query_overlap=NA
+
+p=0.7
+  stable_success | n=651 | mixed_stop=0.000 | mixed_unique=0.735 | queryA_stop=0.000 | queryB_stop=0.000 | query_overlap=0.462
+  transient_success | n=149 | mixed_stop=0.000 | mixed_unique=0.644 | queryA_stop=0.000 | queryB_stop=0.000 | query_overlap=0.638
+  never_success | n=0 | mixed_stop=NA | mixed_unique=NA | queryA_stop=NA | queryB_stop=NA | query_overlap=NA
+
+All experiments completed.

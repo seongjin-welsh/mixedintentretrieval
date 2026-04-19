@@ -1,0 +1,4 @@
+p,Single mixed BM25 joint Hit@10,Online final dual Hit@10,Online ever-success rate,Online mean TTI,Contiguous final Hit@10,Contiguous mean TTI,Oracle final Hit@10,Oracle mean TTI
+0.5,0.97125,0.83625,1.0,7.77375,0.995,5.6325,0.9925,5.02125
+0.6,0.935,0.7525,1.0,8.5425,0.98875,5.8275,0.97875,5.10375
+0.7,0.84625,0.7025,1.0,10.08,0.95625,6.8775,0.93875,5.9025
