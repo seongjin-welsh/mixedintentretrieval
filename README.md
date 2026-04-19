@@ -241,7 +241,7 @@ outputsresults_w_20_c_5
 
 ## Key Result Summary
 
-### Final joint Hit@10 of the online method
+### Final joint Hit@2 of the online method
 
  Setting  p=0.5  p=0.6  p=0.7 
 --------
